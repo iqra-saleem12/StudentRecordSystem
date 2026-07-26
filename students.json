@@ -1,0 +1,23 @@
+[
+    {
+        "roll_no": "101",
+        "name": "iqra",
+        "age": 18,
+        "department": "IT",
+        "marks": 90.0
+    },
+    {
+        "roll_no": "102",
+        "name": "AAli",
+        "age": 19,
+        "department": "AI",
+        "marks": 78.0
+    },
+    {
+        "roll_no": "103",
+        "name": "isma ",
+        "age": 18,
+        "department": "IT",
+        "marks": 89.0
+    }
+]

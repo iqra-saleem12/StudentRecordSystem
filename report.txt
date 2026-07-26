@@ -1,0 +1,11 @@
+Student Report
+==============================
+Total Students: 3
+
+Students in Each Department:
+IT: 2
+AI: 1
+
+Highest Marks: iqra (90.0)
+
+Report Generated: 2026-07-26 22:19:17.013526
